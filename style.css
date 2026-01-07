@@ -1,0 +1,41 @@
+
+/* Here is start of universal starting */
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+/* End of universal styiling */
+
+/* Start of styling  Navigation Bara */
+.nav{
+    background-color: #0c0a0a33;
+    padding: 10px;
+    font-size: 20px;
+    justify-content: center;
+
+    
+}
+.nav ul{
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+  
+    
+    
+
+}
+
+.nav ul li a{
+    text-decoration: none;
+    color: black;
+   
+}
+
+.nav ul li a:hover{
+    background-color: white;
+}
+
+/* End of styling navigation bar */
